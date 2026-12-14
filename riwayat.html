@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SR Gadget Service &mdash; Riwayat Diagnosa</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="riwayat">
+
+<header class="topbar no-print">
+    <div class="container topbar-inner">
+        <div class="topbar-left">
+            <button type="button" class="sidebar-toggle-btn" id="sidebarToggle" aria-label="Buka/Tutup Menu" aria-expanded="false">
+                <span class="hamburger-lines">
+                    <span></span><span></span><span></span>
+                </span>
+            </button>
+            <a href="index.html" class="brand">
+                <span class="brand-logo" aria-hidden="true">
+                    <span class="logo-s">S</span><span class="logo-r">R</span>
+                </span>
+                <span class="brand-text">SR Gadget Service</span>
+            </a>
+        </div>
+    </div>
+</header>
+
+<div class="sidebar-backdrop no-print" id="sidebarBackdrop"></div>
+
+<aside class="sidebar no-print" id="appSidebar" aria-hidden="true">
+    <div class="sidebar-header">
+        <a href="index.html" class="brand">
+            <span class="brand-logo" aria-hidden="true">
+                <span class="logo-s">S</span><span class="logo-r">R</span>
+            </span>
+            <span class="brand-text sidebar-brand-text">SR Gadget Service</span>
+        </a>
+        <button type="button" class="sidebar-close-btn" id="sidebarClose" aria-label="Tutup Menu">&times;</button>
+    </div>
+
+    <nav class="sidebar-nav">
+        <span class="sidebar-label">Menu Utama</span>
+        <ul class="sidebar-links">
+            <li><a href="index.html"><span class="nav-dot"></span><span>Home</span></a></li>
+            <li><a href="diagnosa.html"><span class="nav-dot"></span><span>Diagnosa</span></a></li>
+            <li><a href="riwayat.html" class="active"><span class="nav-dot"></span><span>Riwayat</span></a></li>
+            <li><a href="contact.html"><span class="nav-dot"></span><span>Contact Person</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>Sistem Pakar Diagnosa HP</p>
+        <small>Metode Forward Chaining</small>
+    </div>
+</aside>
+
+<main class="container main-content">
+
+<section class="page-header history-header">
+    <div>
+        <h1>Riwayat Diagnosa</h1>
+        <p>Daftar seluruh hasil diagnosa perangkat Anda yang tersimpan di browser ini.</p>
+    </div>
+    <button type="button" id="btnHapusSemua" class="btn btn-danger-outline" style="display:none;">
+        Hapus Semua Riwayat
+    </button>
+</section>
+
+<div class="alert alert-success" id="riwayatAlert" style="display:none;">Riwayat berhasil dihapus.</div>
+
+<div class="card" id="riwayatContainer"></div>
+
+</main>
+
+<footer class="footer no-print">
+    <div class="container">
+        <p>&copy; <span id="yearNow"></span> <strong>SR Gadget Service</strong> &mdash; Sistem Pakar Diagnosa Kerusakan HP (Forward Chaining)</p>
+    </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

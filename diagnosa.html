@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SR Gadget Service &mdash; Diagnosa Kerusakan</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="diagnosa">
+
+<header class="topbar no-print">
+    <div class="container topbar-inner">
+        <div class="topbar-left">
+            <button type="button" class="sidebar-toggle-btn" id="sidebarToggle" aria-label="Buka/Tutup Menu" aria-expanded="false">
+                <span class="hamburger-lines">
+                    <span></span><span></span><span></span>
+                </span>
+            </button>
+            <a href="index.html" class="brand">
+                <span class="brand-logo" aria-hidden="true">
+                    <span class="logo-s">S</span><span class="logo-r">R</span>
+                </span>
+                <span class="brand-text">SR Gadget Service</span>
+            </a>
+        </div>
+    </div>
+</header>
+
+<div class="sidebar-backdrop no-print" id="sidebarBackdrop"></div>
+
+<aside class="sidebar no-print" id="appSidebar" aria-hidden="true">
+    <div class="sidebar-header">
+        <a href="index.html" class="brand">
+            <span class="brand-logo" aria-hidden="true">
+                <span class="logo-s">S</span><span class="logo-r">R</span>
+            </span>
+            <span class="brand-text sidebar-brand-text">SR Gadget Service</span>
+        </a>
+        <button type="button" class="sidebar-close-btn" id="sidebarClose" aria-label="Tutup Menu">&times;</button>
+    </div>
+
+    <nav class="sidebar-nav">
+        <span class="sidebar-label">Menu Utama</span>
+        <ul class="sidebar-links">
+            <li><a href="index.html"><span class="nav-dot"></span><span>Home</span></a></li>
+            <li><a href="diagnosa.html" class="active"><span class="nav-dot"></span><span>Diagnosa</span></a></li>
+            <li><a href="riwayat.html"><span class="nav-dot"></span><span>Riwayat</span></a></li>
+            <li><a href="contact.html"><span class="nav-dot"></span><span>Contact Person</span></a></li>
+        </ul>
+    </nav>
+
+    <div class="sidebar-footer">
+        <p>Sistem Pakar Diagnosa HP</p>
+        <small>Metode Forward Chaining</small>
+    </div>
+</aside>
+
+<main class="container main-content">
+
+<section class="page-header">
+    <h1 id="diagnosaTitle">Form Diagnosa Kerusakan HP</h1>
+    <p id="diagnosaSubtitle">Masukkan detail perangkat Anda dan pilih seluruh gejala yang sedang dialami.</p>
+</section>
+
+<div class="alert alert-warning" id="formAlert" style="display:none;"></div>
+
+<form id="formDiagnosa" class="card premium-card">
+    <input type="hidden" id="editId" value="">
+
+    <div class="device-grid">
+        <div class="form-group">
+            <label for="merek_hp">Merek HP</label>
+            <input type="text" id="merek_hp" class="form-control" placeholder="Contoh: Samsung, iPhone, Xiaomi, Oppo" required>
+        </div>
+        <div class="form-group">
+            <label for="tipe_hp">Tipe / Seri HP</label>
+            <input type="text" id="tipe_hp" class="form-control" placeholder="Contoh: Galaxy A54, iPhone 13, Redmi Note 12" required>
+        </div>
+    </div>
+
+    <div class="divider-line"></div>
+
+    <div class="form-toolbar">
+        <div>
+            <h2 class="section-subhead">Daftar Gejala Kerusakan</h2>
+            <p class="muted small-text">Pilih gejala yang paling sesuai dengan kondisi perangkat Anda.</p>
+        </div>
+        <div class="toolbar-right">
+            <input type="text" id="searchGejala" class="search-input" placeholder="Cari gejala...">
+            <span class="selected-counter">Terpilih: <strong id="countSelected">0</strong></span>
+        </div>
+    </div>
+
+    <div class="symptom-list" id="symptomList"></div>
+
+    <div class="form-actions">
+        <button type="button" class="btn btn-outline" id="btnResetOrCancel">Reset Pilihan</button>
+        <button type="submit" class="btn btn-primary btn-lg" id="btnSubmitDiagnosa">Diagnosa Sekarang</button>
+    </div>
+</form>
+
+</main>
+
+<footer class="footer no-print">
+    <div class="container">
+        <p>&copy; <span id="yearNow"></span> <strong>SR Gadget Service</strong> &mdash; Sistem Pakar Diagnosa Kerusakan HP (Forward Chaining)</p>
+    </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
